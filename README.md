@@ -36,6 +36,8 @@ Download the ZIP and extract it to an isolated working directory. Each archive i
 | Interference-Protected Memory in Autonomous Two-Body Quantum Systems | [ZIP](RondonDeVivo_Interference_Supplement.zip) | [Zenodo](https://zenodo.org/records/25553968) · [Publication page](https://rondondevivo.com/publications/interference-protected-memory.html) | SHA-256 checks passed; numerical verifier was not completed because the environment lacked python-flint. Follow the archive requirements. |
 | Erasure Bounds and the Temporal Orientation of Verifiable Records | [ZIP](RondonDeVivo_Verifiable_Records_Supplement.zip) | [Zenodo](https://zenodo.org/records/25619702) · [Publication page](https://rondondevivo.com/publications/erasure-bounds-and-verifiable-records.html) | `bash reproduce.sh --verify` verified all 66 entries in the archive manifest. Optional exploratory scripts are not part of the proof pipeline. |
 
+| Coherent Extensions of Even Qubit Algebras and Reconstruction on Physical Overlaps | [ZIP](Coherent_Extensions_Source.zip) | [Zenodo](https://zenodo.org/records/25684757) · [Publication page](https://rondondevivo.com/publications/coherent-extensions-and-physical-overlaps.html) | `python3 reproduce.py --verify-only` verified all supplied checksums; full regeneration not rerun. |
+
 ### Download integrity (SHA-256 of the original ZIPs)
 
 ```text
@@ -43,6 +45,7 @@ a74fe48dcdd9718b27bf4568739d01aca9e57087ca7c077d5f8930712410b9d2  RondonDeVivo_A
 28da9b3ba0209cc942f901d9c2c65a44f964c570eaf4cd36e221e7eea3624757  RondonDeVivo_QuantumRecords_Supplement.zip
 ecbf14ab96adf84ece3c00bfd25731dceae784ae02078e5e45bc19b80532440c  RondonDeVivo_Interference_Supplement.zip
 cddec530f0e328d23db5e62267513c26412e1a1c84a6d0090d130ea17f2388eb  RondonDeVivo_Verifiable_Records_Supplement.zip
+8684c06aa4ffe3afb31a52ce31294e444d6b44a05959516006dd9ad5121a9d91  Coherent_Extensions_Source.zip
 ```
 
 ## Citation and scope
