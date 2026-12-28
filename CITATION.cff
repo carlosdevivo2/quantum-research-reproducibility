@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use these computational materials, please cite this repository and the corresponding preprint listed in the README, using the preprint's existing DOI."
+title: "Quantum Research Reproducibility"
+type: software
+authors:
+  - given-names: "Carlos Gabriel"
+    family-names: "Rondon De Vivo"
+    affiliation: "Independent Researcher, Glendale, California, USA"
+    orcid: "https://orcid.org/0009-0001-1841-6990"
+repository-code: "https://github.com/carlosdevivo2/quantum-research-reproducibility"
+url: "https://rondondevivo.com/"
+abstract: "Original computational supplements, source code, synthetic inputs, archived numerical outputs and verification instructions accompanying research preprints in quantum foundations, quantum information, relational time and quantum records. These materials support theoretical and computational research, not experimental measurements. The corresponding original research records and DOI links are listed in the repository README."
+keywords:
+  - "quantum foundations"
+  - "quantum information"
+  - "relational time"
+  - "quantum records"
+  - "computational reproducibility"
+  - "scientific computing"
