@@ -1,0 +1,3 @@
+# Keep the distributed bytes stable on systems with automatic line-ending conversion.
+*.zip binary
+reading-time-from-a-quantum-reference/** -text
