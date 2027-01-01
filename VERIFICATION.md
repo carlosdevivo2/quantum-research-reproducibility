@@ -1,14 +1,14 @@
-# Computational verification · 28 December 2026
+# Computational verification · 1 January 2027
 
 [Supplement index](README.md) · [SHA-256 list](SHA256SUMS) · [Integrity checker](verify.py)
 
-The five full runs reproduced 19 + 20 + 62 + 25 + 51 = **177 numerical output files** byte for byte. The count excludes figures and manuscript PDFs. It counts files, including summaries and an inventory table, rather than independent experiments. The data are synthetic.
+On 28 December 2026, the five full runs reproduced 19 + 20 + 62 + 25 + 51 = **177 numerical output files** byte for byte. The count excludes figures and manuscript PDFs. It counts files, including summaries and an inventory table, rather than independent experiments. The data are synthetic. The January 2027 [pairwise certification checks](#pairwise-certification) are reported separately.
 
 ## Environment and method
 
 Linux x86-64, CPython 3.12.16, Bash and the package versions in each supplement. Across the collection these include NumPy 2.3.5, SciPy 1.17.0, pandas 2.2.3, Matplotlib 3.10.8, python-flint 0.9.0, SymPy 1.14.0, mpmath 1.3.0 and ReportLab 4.4.10. The C++ enumerations used g++ 14.2.0. Leave Python assertions enabled. The drivers constrain numerical library threads where indicated.
 
-1. In a fresh checkout run `python3 verify.py`. This compares seven ZIPs and one directory manifest to the top-level hashes, then checks all eight manifests.
+1. In a fresh checkout run `python3 verify.py`. This compares eight ZIPs and one directory manifest to the top-level hashes, then checks all nine manifests.
 2. Work on a separate copy of the directory or a fresh extraction of a single ZIP. Keep the original outputs for comparison. In the directory containing its main README, install its pinned dependencies as needed.
 3. Use the corresponding commands below. Some drivers overwrite data and figures. Differences in libraries, fonts, precision or hardware can affect byte comparisons. Check numeric tolerances and model assumptions before interpreting any difference.
 
@@ -62,3 +62,14 @@ For B8, the lower bounds exceed 0.9997778 for the prescribed readout list and 0.
 ## Coherent Extensions
 
 **Full run.** Run `python reproduce.py --out verification_run` with a new output path and a C++17 compiler available. The three groups reproduced 17, 26 and eight CSV files. All 51 files matched byte for byte, covering 36,644 rows excluding headers. One table inventories the reference files. The two graph counts agreed through seven vertices. The finite checks leave the general mathematical arguments for separate review.
+
+## Pairwise certification
+
+**Full run · 1 January 2027.** Extract [the supplement](RondonDeVivo_Pairwise_Certification_Supplement.zip) and use the Pairwise directory. With CPython 3.12.16 and the packages in requirements.txt, run the following commands with assertions enabled.
+
+    python3 reproduce.py --integrity
+    python3 reproduce.py --jobs 4 --figures
+
+The manifest covers 142 files. The driver deletes the target tables in a temporary copy before regenerating them. At five sites it reproduced six CSVs byte for byte and checked 644 rational bounds. At seven sites the Taylor and Bernstein calculations each checked 34 intervals against the same candidate matrices. The six resulting CSV data sets matched the archived rows, and every interval bound was below 27/2000. Both figures matched their reference text and rendering. The five-site controls also tested 24 reconstruction cases and the transfer signatures.
+
+The seven-site conclusion covers 0 < 2 − 2 cos θ ≤ 1/25 on the principal arc. The computations do not resolve the remaining angular interval. The analytical reduction, model assumptions and physical interpretation require separate scrutiny. See Sections 3–11 of the [preprint](https://doi.org/10.5281/zenodo.25872659).

@@ -4,7 +4,7 @@
 
 [Research website](https://rondondevivo.com/) · [ORCID](https://orcid.org/0009-0001-1841-6990) · [Google Scholar](https://scholar.google.com/citations?user=GoyewpV3eBMC&hl=es) · [INSPIRE](https://inspirehep.net/authors/3214760)
 
-What can a physical record tell us about the past? This repository contains the code, synthetic inputs and numerical results for eight preprints. The related journal article [Page-Curve Cosmology](https://doi.org/10.3390/quantum8030059) gives the cosmological motivation. The calculations here concern specific mathematical models. Their interpretation depends on the state, dynamics and observations available to each reader.
+What can a physical record tell us about the past? This repository contains the code, synthetic inputs and numerical results for nine preprints. The related journal article [Page-Curve Cosmology](https://doi.org/10.3390/quantum8030059) gives the cosmological motivation. The calculations here concern specific mathematical models. Their interpretation depends on the state, dynamics and observations available to each reader.
 
 ## Start with a four-bit example
 
@@ -17,7 +17,7 @@ python3 examples/agreement.py
 python3 verify.py
 ```
 
-The second command checks [the distribution hashes](SHA256SUMS) and all 480 files listed in the eight public manifests. It reads ZIP members in memory without extracting them or executing any research code. Run it on a fresh checkout. For calculations, extract the chosen ZIP into a separate folder and follow its README. The first supplement is an ordinary directory.
+The second command checks [the distribution hashes](SHA256SUMS) and all 622 files listed in the nine public manifests. It reads ZIP members in memory without extracting them or executing any research code. Run it on a fresh checkout. For calculations, extract the chosen ZIP into a separate folder and follow its README. The first supplement is an ordinary directory.
 
 ## Preprints and computational supplements
 
@@ -33,11 +33,14 @@ Each title opens the author's abstract. The Zenodo record provides the manuscrip
 | [Interference-Protected Memory in Autonomous Two-Body Quantum Systems](https://rondondevivo.com/publications/interference-protected-memory) | [Zenodo](https://zenodo.org/records/25553968) | [ZIP](RondonDeVivo_Interference_Supplement.zip) | [Full run](VERIFICATION.md#interference-protected-memory) |
 | [Erasure Bounds and the Temporal Orientation of Verifiable Records](https://rondondevivo.com/publications/erasure-bounds-and-verifiable-records) | [Zenodo](https://zenodo.org/records/25619702) | [ZIP](RondonDeVivo_Verifiable_Records_Supplement.zip) | [Quick run](VERIFICATION.md#erasure-bounds) |
 | [Coherent Extensions of Even Qubit Algebras and Reconstruction on Physical Overlaps](https://rondondevivo.com/publications/coherent-extensions-and-physical-overlaps) | [Zenodo](https://zenodo.org/records/25684757) | [ZIP](Coherent_Extensions_Source.zip) | [Full run](VERIFICATION.md#coherent-extensions) |
+| [Pairwise Certification of Coherent Terminal Relations in a Static Quantum Exchange Network](https://rondondevivo.com/publications/pairwise-certification-of-coherent-terminal-relations) | [Zenodo](https://zenodo.org/records/25872659) | [ZIP](RondonDeVivo_Pairwise_Certification_Supplement.zip) | [Full run](VERIFICATION.md#pairwise-certification) |
 
 ## Reproducibility and citation
 
+On 1 January 2027 the *Pairwise Certification* run reproduced six five-site tables, checked 34 seven-site intervals with each of two methods and regenerated both figures. The two interval checks share the same candidate matrices.
+
 On 28 December 2026, five complete computational runs reproduced all **177 CSV and JSON files** included in their numerical comparisons byte for byte. Three other packages underwent narrower checks. [Read the verification record](VERIFICATION.md) before interpreting these results. Repeating the supplied programs tests computational consistency. Independent implementations, mathematical review and experimental tests address separate questions.
 
-The ZIPs for *Local Records* and *Temporal Orientation* are computational editions with their own manifests. They include calculation code and reference data. The other five ZIPs retain their previous filenames and contents.
+The ZIPs for *Local Records* and *Temporal Orientation* are computational editions with their own manifests. They include calculation code and reference data. The *Pairwise Certification* archive contains the scripts, integer certificates, search seeds and reference results for the five- and seven-site paper.
 
 Please cite the corresponding preprint using its existing record. To identify the exact software revision, include the Git commit along with the archive hash from [SHA256SUMS](SHA256SUMS). [CITATION.cff](CITATION.cff) describes the collection.

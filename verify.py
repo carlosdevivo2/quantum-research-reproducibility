@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify the eight distributed supplements locally with the Python standard library.
+"""Verify the nine distributed supplements locally with the Python standard library.
 
 This reads file bytes only. It does not extract ZIPs or execute research scripts.
 Run on a fresh checkout before regenerating any results.
@@ -56,8 +56,8 @@ def verify_archive(path):
 def main():
     catalog = manifest((ROOT / "SHA256SUMS").read_bytes())
     ref = f"{DIRECTORY}/SHA256.txt"
-    if ref not in catalog or len(catalog) != 8:
-        raise ValueError("Expected seven ZIPs and the Reading Time manifest")
+    if ref not in catalog or len(catalog) != 9:
+        raise ValueError("Expected eight ZIPs and the Reading Time manifest")
     total = 0
     for name, digest in catalog.items():
         path = ROOT / name
