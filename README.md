@@ -44,3 +44,8 @@ On 28 December 2026, five complete computational runs reproduced all **177 CSV a
 The ZIPs for *Local Records* and *Temporal Orientation* are computational editions with their own manifests. They include calculation code and reference data. The *Pairwise Certification* archive contains the scripts, integer certificates, search seeds and reference results for the five- and seven-site paper.
 
 Please cite the corresponding preprint using its existing record. To identify the exact software revision, include the Git commit along with the archive hash from [SHA256SUMS](SHA256SUMS). [CITATION.cff](CITATION.cff) describes the collection.
+
+## Research animations
+
+- [More Access, Less Entropy?](https://www.youtube.com/watch?v=uR1oD461iTk) shows how the order of access changes the entropy curve for three Bell pairs. This six-qubit example was created for the video, drawing on Appendix A.1 of [*Page-Curve Cosmology*](https://doi.org/10.3390/quantum8030059).
+- [Same Entropy, Different Memories?](https://www.youtube.com/watch?v=k3Wg5ytNUKg) follows two four-cell histories with identical entanglement spectra and different record counts. See Theorem 1 of [*Quantum Records and the Arrow of Time*](https://zenodo.org/records/25468366) and the [computational checks](VERIFICATION.md#quantum-records).
